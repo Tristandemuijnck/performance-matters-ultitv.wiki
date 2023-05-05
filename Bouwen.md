@@ -149,8 +149,31 @@ Ten tweede kan ik aan de slag gaan met het loopen door deze nieuw gemaakte array
 De actions data heb ik in een aparte module in elkaar gezet. Dit houdt de code overzichtelijk en makkelijk aan te passen. Ik kan het player object en de benodigde statistieken json meegeven met de volgende line code:
 
 ```javascript
+// TeamOne.ejs
 <%- include('./actions', { player:player, gameStats }) %>
 ```
+
+Binnen Actions.ejs maak ik voor elke statistiek een variabele aan. 
+* Goals - Het ophalen van het totaal aantal goals per speler in een wedstrijd wordt gedaan met de `filter` functie. Vervolgens gebruik ik `.length` om het aantal elementen binnen de array bij elkaar op te tellen, om zo tot een totaal aantal goals te komen. 
+* Assists - Dit zelfde principe pas ik toe voor het berekenen van het aantal assists.
+```javascript
+let goal = gameStats.stats[0].point.filter(pt => pt.scoredBy.id === player.id).length
+let assist = gameStats.stats[0].point.filter(pt => pt.assistBy.id === player.id).length
+```
+
+Het berekenen van blocks en turnovers is iets complexer, omdat dit velden betreft die uit meerdere waardes kan bestaan. 
+<br><br>
+Ik gebruik de `reduce` functie om de waardes binnen de array bij elkaar op te tellen.
+
+```javascript
+let block = gameStats.stats[0].point.reduce((count, pt) => {
+    return (pt.blockPlayers ? count = count + pt.blockPlayers.filter(bp => bp === player.id).length : count = 0)
+}, 0)
+
+let turnover = gameStats.stats[0].point.reduce((count, pt) => {
+    return (pt.turnoverPlayers ? count = count + pt.turnoverPlayers.filter(tp => tp === player.id).length : count = 0)
+}, 0)
+``` 
 
 
 
