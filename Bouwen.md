@@ -36,3 +36,128 @@ Daarnaast hebben we de mappenstructuur opgezet met daarin:
 * **Public** folder voor _assets_, _fonts_, _scripts_ & _styles_.
 * **Views** folder voor alles wat te maken heeft met pages. Denk hierbij aan een _modules folder_, _partials folder_ en een _index.ejs_ file.
 * **.gitignore** file om ervoor te zorgen dat de een aantal files en folders niet mee worden gestuurd met een commit, zoals de _node_modules_ folder.
+<br>
+De rest van deze bouwfase wikipage is verdeeld over de individuele teamleden. Hier wordt uitgelegd wat er is gemaakt en hoe. 
+
+***
+
+# [Tristan](https://github.com/Tristandemuijnck)
+
+## Projectgrenzen
+Ik ben binnen dit project verantwoordelijk voor de volgende onderdelen:
+* Players list
+* Extra player info
+* Responsive ondersteuning van bovenstaande punten
+
+Ook ben ik als losstaand project bezig met het maken van de api waar data binnen dit project op is gebaseerd. 
+<br>
+Voor extra info over de api heb ik een [aparte wiki](https://github.com/Tristandemuijnck/Ultitv-api/wiki/Bouwen) geschreven.
+
+## Player list - static data
+Ik werk binnen dit project volgens het mobile first principe. Dit houdt in dat ik tijdens het stylen van de website begin met de mobiele versie. Vervolgens voeg ik styling toe voor grotere schermen.
+
+De player list is onderverdeeld in 2 delen. De players van team 1 en de players van team 2. Elke player krijgt een eigen card, of in dit geval een 'row', met daarin het rugnummer, de naam en de statistieken van de player tijdens de wedstrijd. Ik heb niet meteen gebruik gemaakt van dynamische data uit de api, omdat deze data nog niet beschikbaar was.
+
+```html
+<!-- Player row -->
+<div class="player-card">
+	<div class="card-left">
+		<p class="player-number">1</p>
+		<p class="player-name">John Smith</p>
+	</div>
+	<div class="card-right">
+		<div class="actions">
+			<p class="action goal">1</p>
+			<p class="action assist">2</p>
+			<p class="action block">0</p>
+			<p class="action turnover">2</p>
+		</div>
+	</div>
+</div>
+```
+
+## Modules
+Tijdens het maken van de player list ben ik er achter gekomen dat het handig is om beide teams van elkaar gescheiden te houden. Dit zorgt ervoor dat het schuiven binnen de layout makkelijker wordt. 
+
+Een handige manier om dit op te lossen is het maken van modules. Ik heb hiervoor de volgende modules aangemaakt:
+* TeamOne - Module voor alle spelers uit team 1.
+* TeamTwo - Module voor alle spelers uit team 2.
+* Actions - Module voor de statistieken van een speler tijdens een wedstrijd.
+
+Het plaatsen van een module binnen html code gaat als volgt: 
+```javascript
+<%- include('./modules/Players/TeamOne') %>
+```
+
+## Player list - dynamic data
+Binnen het api project heb ik vooruitgang geboekt wat betreft het op kunnen halen van player data. Deze api data kan ik nu gaan gebruiken om de player list dynamisch te maken. 
+
+Ten eerste begin ik met het aanmaken van een variabele voor de basis url van de api. 
+```javascript
+// Api url
+const apiUrl = "https://ultitv-api.netlify.app/api/v2"
+```
+
+Vervolgens maak ik gebruik van een functie om de data op te halen uit de api. 
+```javascript
+// Api call function
+async function dataFetch(url) {
+    const data = await fetch(url)
+        .then((response) => response.json())
+        .catch((error) => error)
+    return data
+}
+```
+
+Binnen de get van de index route maak ik vervolgens een aantal variabele aan waar de basis url van de api wordt samengevoegd met de gewenste endpoint van de api. Vervolgens stuur ik deze data mee naar de index.ejs.
+```javascript
+server.get("/", async (req, res) => {
+    const gameData = await dataFetch(`${apiUrl}/games?id=111`)
+    const playerData = await dataFetch(`${apiUrl}/players`)
+    const gameStats = await dataFetch(`${apiUrl}/stats?id=111`)
+
+    res.render("index", { gameData, playerData, gameStats })
+})
+```
+
+Met deze data kan ik nu per speler het rugnummer, de naam en de statistieken weergeven.
+<br><br>
+Als eerst maak ik gebruik van de `filter` functie binnen javascript. Deze functie zorgt ervoor dat ik een nieuwe array kan maken met de data die ik wil hebben. In het geval van de team 1 players list zijn dit alle spelers die bij team 1 horen.
+
+```javascript
+const team1Players = playerData.players.filter(player => player.team.name === gameData.games[0].team1.name)
+```
+Ten tweede kan ik aan de slag gaan met het loopen door deze nieuw gemaakte array. Binnen de module 'TeamOne' wil ik het rugnummer en de naam van de speler weergeven. Dit kan ik bereiken met behulp van een `forEach` loop op de 'team1Players' array. 
+
+```javascript
+<% team1Players.forEach(player => { %>
+	<div class="player-card">
+		<div class="card-left">
+			<p class="player-number"><%- player.jerseyNumber %></p>
+			<p class="player-name"><%- player.name %></p>
+		</div>
+		<div class="card-right">
+			<div class="actions">
+				<%- include('./actions', { player:player, gameStats }) %>
+			</div>
+		</div>
+	</div>
+<% }) %>
+```
+
+### Actions data
+De actions data heb ik in een aparte module in elkaar gezet. Dit houdt de code overzichtelijk en makkelijk aan te passen. Ik kan het player object en de benodigde statistieken json meegeven met de volgende line code:
+
+```javascript
+<%- include('./actions', { player:player, gameStats }) %>
+```
+
+
+
+***
+
+# [Siem](https://github.com/Siem-P)
+
+***
+
+# [Elina](https://github.com/elina2022)
