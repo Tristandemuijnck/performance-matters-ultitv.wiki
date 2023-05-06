@@ -163,7 +163,7 @@ let assist = gameStats.stats[0].point.filter(pt => pt.assistBy.id === player.id)
 
 Het berekenen van blocks en turnovers is iets complexer, omdat dit velden betreft die uit meerdere waardes kan bestaan. 
 <br><br>
-Ik gebruik de `reduce` functie om de waardes binnen de array bij elkaar op te tellen.
+Ik gebruik de `reduce` functie om de waardes binnen de array bij elkaar op te tellen. De waarde is afhankelijk van het feit dat er een block heeft plaatsgevonden. Als er een block heeft plaatsgevonden wordt er gekeken naar hoeveel blocks er zijn gedaan. Dit wordt gedaan met behulp van de `filter` functie in combinatie met de `.length` functie, net zoals dat wordt gedaan bij de goals en assists. Voor turnovers geldt hetzelfde principe, `reduce` om op te tellen en `filter` om het aantal te vinden om op te tellen.
 
 ```javascript
 let block = gameStats.stats[0].point.reduce((count, pt) => {
@@ -174,7 +174,23 @@ let turnover = gameStats.stats[0].point.reduce((count, pt) => {
     return (pt.turnoverPlayers ? count = count + pt.turnoverPlayers.filter(tp => tp === player.id).length : count = 0)
 }, 0)
 ``` 
+Nu alle variabele een juiste waarde hebben gekregen kan ik beginnen met het printen van deze statistieken. Ik maak een array aan van 'actions'. Hierin staan de 4 verschillende variabelen. 
 
+```javascript
+const actions = ["goal", "assist", "block", "turnover"] 
+```
+
+Deze waardes binnen de array gebruik ik vervolgens in een `forEach` loop. Reden voor de array is het efficient maken van de foreach loop. Het is de bedoeling dat statistieken die een waarde hebben van 0, doorzichtig worden. Dit bereik ik met het gebruiken van een if statement om te checken of het getal hoger is dan 0. Ook maak ik gebruik van de `eval` functie. Deze zorgt ervoor dat ik strings om kan zetten naar bruikbare variabele. Dit zorgt ervoor dat ik maar 1 if statement hoef te schrijven i.p.v. 1 voor elke statistiek.
+
+```javascript
+actions.forEach(action => {
+    if (eval(action) > 0) { %>
+        <p class="action <%- action %>"><%- eval(action) %></p>
+    <% } else { %>
+        <p class="action <%- action %> reduced-opacity"><%- eval(action) %></p>
+    <% }
+})
+```
 
 
 ***
