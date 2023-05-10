@@ -192,6 +192,39 @@ actions.forEach(action => {
 })
 ```
 
+## Player facts modal
+Ik heb de player facts modal gemaakt met behulp van de `dialog` tag in html. Deze zorgt ervoor dat ik op een simpele manier een modal kan maken. Het modal component wordt in de `forEach` loop van de player card gezet, en het player object wordt meegestuurd met het component.
+
+```
+<%- include('./FactsModal', { player }) %>
+```
+
+Vervolgens gebruik ik een `if` statement om te checken of er facts beschikbaar zijn voor een speler. Als dit niet het geval is komt de tekst 'No facts available' tevoorschijn. Als er wel facts beschikbaar zijn wordt er met een `forEach` loop door de verschillende facts gelooped. In de facts card wordt dan de vraag en het antwoord weergegeven. 
+
+```javascript
+<div class="dialog-content">
+            <% if (player.facts.length > 0){ %>
+                <% player.facts.forEach(fact => { %>
+                    <div class="fact-group">
+                        <div class="fact-title">
+                            <p><%- fact.question.title %></p>
+                        </div>
+                        <div class="fact-answer">
+                            <p><%- fact.answer %></p>
+                        </div>
+                    </div>
+                <% }) %>
+            <% } else { %>
+                <div class="fact-group">
+                    <div class="fact-title">
+                        <p>No facts available</p>
+                    </div>
+                </div>
+            <% } %>
+        </div>
+```
+
+
 
 ***
 
