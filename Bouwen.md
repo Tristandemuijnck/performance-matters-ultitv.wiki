@@ -237,8 +237,32 @@ In dit project heb ik aan de volgende onderdelen gewerkt:
 * Gescoorde punten
 
 
+## Scored Points - Static version
+
+In de Hi-fi schets heb nagedacht over hoe het compact weergeven van gescoorde punten zou kunnen werken. Na het maken van de schets ben ik begonnen van met het bouwen van de `section` waarin alle elementen die ik nodig had van te pas zouden komen.
+
+In de scoreboard staan punten die gescoord worden. In eerste instantie was het de bedoeling dat de spelernamen weergegeven op elk een nieuwe regel en met  Jersey nummer + een icoontje voor het visualiseren van een **Offensive point** of **Defensive point**. Uiteindelijk zijn deze er niet bijgekomen. Het scoreboard is onderverdeeld in 3 onderdelen. Als wrapper is er een grid-container waarmee controle is over de rest van de elementen. Dan komt het speler kaartje, in het midden een bulletpoint om te laten zien dat er een nieuw punt gemaakt is. En aan de rechter zijde de score huidige na het maken van een nieuw punt.
+
+![image](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/97cf441c-cea2-4461-a9f7-a15cc198b78d)
+
+Daarnaast zou elk punt voorzien worden van de minuut waarop het punt gescoord wordt. 
+
+## Modules 
+
+Aan de hand van [Tristan zijn manier van werken met modules](https://github.com/Tristandemuijnck/performance-matters-ultitv/wiki/Bouwen#modules) en het scheiden van stukken code heb ik ook modules gebruikt voor de componenten. Dit zorgte voor makkelijke implementatie van stukken code en houdt het hoofd bestand erg overzichtelijk.
+
+Dit is nogmaals voor andere stukken code ook gebruikt, bijvoorbeeld:
+
+* Scoreboard
+* Formulieren - Voor het maken van nieuwe players, teams, facts & questions.
+
+Voor de forms hebben we een snelle oplossing gebruikt en elk formulier bij elkaar gezet. Dit was niet helemaal de bedoeling, deze moeten eigenlijk ieder een eigen plek krijgen op de website.
+
+![image](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/338a615c-bebe-461f-9ae1-a3839d0334d9)
+
+## Scoreboard - upgrade naar dynamische Data
 
 
-***
+## Formulieren & backend
 
 # [Elina](https://github.com/elina2022)
