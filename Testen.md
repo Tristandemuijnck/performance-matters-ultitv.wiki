@@ -5,6 +5,10 @@ Tijdens het werken aan dit project zijn we een aantal problemen tegengekomen. Hi
 
 
 # Lighthouse
+Als eerste test hebben wij een lighthouse test uitgevoerd. De resultaten hiervan zijn positief op een enkel performance puntje na.
+
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/6a7387d3-c462-4346-905d-7ad38ef6a419" width=600>
+
 
 # Responsiveness
 
