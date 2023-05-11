@@ -23,3 +23,7 @@ De uitkomst van de test is dat de mobile versie werkt naar behoren.
 De uitkomst van de tablet test is dat de tablet versie ook werkt naar behoren.
 
 <img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/950c896f-de42-45a2-a84b-691b62039c0b" width=600>
+
+
+## Desktop
+Tenslotte was het de beurt aan de desktop versie. Ook hier was alles in orde.
