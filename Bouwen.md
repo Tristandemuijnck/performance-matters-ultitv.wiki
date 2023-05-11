@@ -276,3 +276,10 @@ Ik heb deze componenten elk één voor één in de mobiele versie gebouwd. Dit v
 Het ontwerp van de header bestond uit het Commentary Source-logo en verschillende tags over de game, zoals de divisie en de naam. Vanwege beperkte schermruimte moest het ontwerp dynamisch zijn. Om dit effect te bereiken, heb ik ervoor gezorgd dat de li's (tags) naast elkaar werden geplaatst met behulp van '[white-space: nowrap;](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L126)'. Doordat deze in een container zaten waar een [overflow: hidden;](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L100) op zat, overflowde ze niet tot de rand van de pagina.
 
 Om de tekst heen en weer te laten bewegen, heb ik gebruik gemaakt van een [keyframe](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L113-L123). Ik heb 'transform: translateX(0)' toegepast op 0% en 100%, en 'transform: translateX(-20%)' op 50%. Vervolgens heb ik deze keyframe als [animatie](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L110) toegepast op de ul binnen de container. Door de waarde 'infinite' hieraan toe te voegen, blijft de animatie constant bewegen.
+
+
+## Gamescore
+De gamescore was compleet statisch en er hoefde ook geen JavaScript op worden toegepast. Ik heb hier dus enkel de elementen (vlaggen en score) in een [flexbox](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L188-L189) geplaats om zet netjes naast elkaar weer te geven. 
+
+
+## Navigatie
