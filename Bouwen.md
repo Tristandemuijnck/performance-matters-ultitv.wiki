@@ -262,7 +262,7 @@ Voor de forms hebben we een snelle oplossing gebruikt en elk formulier bij elkaa
 
 ## Scoreboard - upgrade naar dynamische Data
 
-
+Na het maken van de statische versie is het tijd om te upgraden naar wat dynamische data. Hiervoor heb ik de API nodig en wat variabelen. Ik kan gebruik maken van al een voor gedefiniëerde variabele die ergens anders voor wordt gebruikt, om ook mijn compononent te voorzien van data.
 
 Hiervoor moest ik eerst de data fetchen uit de API. Met deze URL:
 
@@ -283,7 +283,13 @@ async function dataFetch(url) {
 }
 ```
 
-Verder maak ik gebruik van een eerder gebruikt variabel `const gameStats` aan om de data die ik nodig heb hier in te zetten.
+Verder maak ik gebruik van een eerder gebruikt variabel `const gameStats` aan om de data die ik nodig heb hier in te zetten. Deze variabel is nu gevuld met data uit de API.
+
+![image](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/0f1b6f09-1593-4748-a868-e85e7bba8572)
+
+Vervolgens wordt deze gerendered naar de index en kan ik gebruik maken van deze data. In de `gameStats` variabel zit nu al deze data en ik wil graag alles onder het **point** object gebruiken. 
+
+![image](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/0965c409-2228-48c2-8bbd-86fab7152143)
 
 
 ## Formulieren & backend
