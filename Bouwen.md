@@ -306,3 +306,8 @@ De gamescore was compleet statisch en er hoefde ook geen JavaScript op worden to
 
 
 ## Navigatie
+De navigatie was om ervoor te zorgen dat gebruikers er zelf voor konden kiezen wat er getoond zou worden op het scherm. Als je eerst de website opent staat alleen het scoreboard getoond en de players staan op 'display: none;'. Maar aangezien dit is aangegeven binnen JS zou je je als de pagina zonder JS opent wel allebei de componenten gewoon zien. Dit zorgt voor progressive enhancement. 
+
+Om de navigatie werkend te krijgen heb ik eerst [elk element in een variabele opgeslagen](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/scripts/script.js#L1-L9). Vervolgens heb ik met if else statement aangegeven wanneer er bepaalde components wel en niet moesten worden weergegeven. Boven 90rem/1440px was er namelijk genoeg ruimte om alles tegelijk weer te geven. De navigatie was dan dus überhaupt niet zichtbaar.
+[Deze functie](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/scripts/script.js#L1-L9) checkt eerst of de elementen op block of none staan. Als er op wordt geklikt veranderd de display naar het gene waar die niet op staat. Zo kan je elk stuk toggelen en kijken hoe je de pagina het liefst gebruikt.
+Tot slot heb ik de functie met een '[addEventListener](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/scripts/script.js#L18-L20)' op de navigatie buttons gezet en als argument het bijhorende block meegegeven. 
