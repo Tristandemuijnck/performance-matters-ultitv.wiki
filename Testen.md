@@ -11,5 +11,3 @@ Als eerste test hebben wij een lighthouse test uitgevoerd. De resultaten hiervan
 
 
 # Responsiveness
-
-# PageSpeed Insights
