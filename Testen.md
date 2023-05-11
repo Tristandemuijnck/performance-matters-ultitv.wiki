@@ -27,3 +27,5 @@ De uitkomst van de tablet test is dat de tablet versie ook werkt naar behoren.
 
 ## Desktop
 Tenslotte was het de beurt aan de desktop versie. Ook hier was alles in orde.
+
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/a71b5c54-4b34-49e4-83c3-81fb290836d0" width=600>
