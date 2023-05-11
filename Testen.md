@@ -12,3 +12,10 @@ Als eerste test hebben wij een lighthouse test uitgevoerd. De resultaten hiervan
 
 # Responsiveness
 De volgende stap binnen de testfase is het testen van responsiveness. De prioriteit ligt voor de opdrachtgevers op tablet en groter, maar we hebben ook een mobile layout gemaakt omdat ze hier later de optie voor willen hebben.
+
+## Mobile
+De uitkomst van de test is dat de mobile versie werkt naar behoren.
+
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/55fcef19-5b42-4c67-898d-e9168eee3f90" height=600>
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/094a8b66-1e8d-4e58-9107-d58d14904ecb" height=600>
+
