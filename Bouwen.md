@@ -263,6 +263,29 @@ Voor de forms hebben we een snelle oplossing gebruikt en elk formulier bij elkaa
 ## Scoreboard - upgrade naar dynamische Data
 
 
+
+Hiervoor moest ik eerst de data fetchen uit de API. Met deze URL:
+
+```JavaScript
+// Api url
+const apiUrl = "https://ultitv-api.netlify.app/api/v2"
+```
+
+Met een functie kan ik daarna de data uit de API halen en in een variabele genaamd data stoppen.
+
+```JavaScript
+// Api call function
+async function dataFetch(url) {
+    const data = await fetch(url)
+        .then((response) => response.json())
+        .catch((error) => error)
+    return data
+}
+```
+
+Verder maak ik gebruik van een eerder gebruikt variabel `const gameStats` aan om de data die ik nodig heb hier in te zetten.
+
+
 ## Formulieren & backend
 
 # [Elina](https://github.com/elina2022)
