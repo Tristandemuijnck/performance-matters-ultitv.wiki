@@ -28,6 +28,7 @@ Zie bouwfase voor meer uitleg:
 
 
 ## LoFi schets - Elina
+![WhatsApp Image 2023-05-11 at 22 49 50](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/112861148/3eafc8a2-dd77-4500-9ea1-714a72a562af)
 
 ***
 
