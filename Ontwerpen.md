@@ -12,6 +12,8 @@ Van deze beste opties hebben we vervolgens individueel een HiFi schets gemaakt.
 <img src="https://user-images.githubusercontent.com/43402897/236303915-8d72f1e2-bc1c-4836-a66f-ca98283a30ea.png" height="600">
 
 ## LoFi schets - Siem
+
+
 ## LoFi schets - Elina
 
 ***
@@ -24,5 +26,8 @@ Van deze beste opties hebben we vervolgens individueel een HiFi schets gemaakt.
 
 
 ## HiFi schets - Siem
+
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/3d266b9c-2906-4b7c-8747-fe759858ae54" width="400px">
+
 ## HiFi schets - Elina
 
