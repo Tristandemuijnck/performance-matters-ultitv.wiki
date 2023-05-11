@@ -266,3 +266,13 @@ Voor de forms hebben we een snelle oplossing gebruikt en elk formulier bij elkaa
 ## Formulieren & backend
 
 # [Elina](https://github.com/elina2022)
+## Projectgrenzen
+Ik heb gedurende dit project gewerkt aan de header, gamescore en de navigatie.
+
+## Werkwijze
+Ik heb deze componenten elk één voor één in de mobiele versie gebouwd. Dit vond ik erg handig werken omdat ik daarna makkelijk kom ombouwen naar de tablet en desktop versie in plaats van juist naar een kleiner scherm. Toen ik dat ging doen heb ik gebruik gemaakt van media queries in CSS. [Hier](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L55) heb ik bijvoorbeeld een media query met een range tussen 48 en 90rem. Die wordt gebruikt voor het tablet design.
+
+## Header
+Het ontwerp van de header bestond uit het Commentary Source-logo en verschillende tags over de game, zoals de divisie en de naam. Vanwege beperkte schermruimte moest het ontwerp dynamisch zijn. Om dit effect te bereiken, heb ik ervoor gezorgd dat de li's (tags) naast elkaar werden geplaatst met behulp van '[white-space: nowrap;](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L126)'. Doordat deze in een container zaten waar een [overflow: hidden;](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L100) op zat, overflowde ze niet tot de rand van de pagina.
+
+Om de tekst heen en weer te laten bewegen, heb ik gebruik gemaakt van een [keyframe](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L113-L123). Ik heb 'transform: translateX(0)' toegepast op 0% en 100%, en 'transform: translateX(-20%)' op 50%. Vervolgens heb ik deze keyframe als [animatie](https://github.com/Tristandemuijnck/performance-matters-ultitv/blob/103f3b11f4e827274d0b5c5af6a1d50e0ad38d51/public/styles/style.css#L110) toegepast op de ul binnen de container. Door de waarde 'infinite' hieraan toe te voegen, blijft de animatie constant bewegen.
