@@ -230,6 +230,15 @@ Vervolgens gebruik ik een `if` statement om te checken of er facts beschikbaar z
 
 # [Siem](https://github.com/Siem-P)
 
+## Projectgrenzen
+
+In dit project heb ik aan de volgende onderdelen gewerkt:
+* Forms & serverside script voor de afhandeling (samen met Tristan)
+* Gescoorde punten
+
+
+
+
 ***
 
 # [Elina](https://github.com/elina2022)
