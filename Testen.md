@@ -11,3 +11,4 @@ Als eerste test hebben wij een lighthouse test uitgevoerd. De resultaten hiervan
 
 
 # Responsiveness
+De volgende stap binnen de testfase is het testen van responsiveness. De prioriteit ligt voor de opdrachtgevers op tablet en groter, maar we hebben ook een mobile layout gemaakt omdat ze hier later de optie voor willen hebben.
