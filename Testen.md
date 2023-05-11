@@ -29,3 +29,9 @@ De uitkomst van de tablet test is dat de tablet versie ook werkt naar behoren.
 Tenslotte was het de beurt aan de desktop versie. Ook hier was alles in orde.
 
 <img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/a71b5c54-4b34-49e4-83c3-81fb290836d0" width=600>
+
+# HTML Validator
+Ten slotte hebben wij nog een HTML validator gebruikt om de HTML code te testen. 
+
+<img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/b4d80faf-e191-4d97-8b43-c929acdd1b1f" width=600>
+
