@@ -13,6 +13,19 @@ Van deze beste opties hebben we vervolgens individueel een HiFi schets gemaakt.
 
 ## LoFi schets - Siem
 
+Voor dit project had ik een idee om ook gebruik te maken van de fullscreen functionaliteit in browsers. Deze functionaliteit kan ook aangeroepen worden door CSS en Javascript. Dit was een leuk idee, omdat deze applicatie gebruikt kan worden op de tablet en desktop vooral. Om de gebruiker dus ook de mogelijkheid te geven om over te schakelen naar een view waarin meerdere viewports verschillende soorten informatie weergeven. 
+
+Zie foto hieronder:
+![Lofi schets](https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/64197688/9a529c99-a780-46ad-9d37-60f19486f59d)
+
+Maar waar ik uiteindelijk nog tegenaan moest lopen, dat kwam pas toen ik dit idee ging prototypen. Op dit moment kwam ik tegen problemen aan. Uiteindelijk is dit idee niet verder door ontwikkeld, omdat we tegen problemen aanliepen die dit idee demotiveerde.
+
+Zie bouwfase voor meer uitleg:
+
+
+
+
+
 
 ## LoFi schets - Elina
 
