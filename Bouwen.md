@@ -294,6 +294,9 @@ Vervolgens wordt deze gerendered naar de index en kan ik gebruik maken van deze 
 
 ## Formulieren & backend
 
+Voor het maken van de formulieren hebben we ook API data gebruikt. In het formulier voor het maken van nieuwe **Questions** & **Facts **, worden data gebruikt van bestaande questions, teams & players. 
+
+
 # [Elina](https://github.com/elina2022)
 ## Projectgrenzen
 Ik heb gedurende dit project gewerkt aan de header, gamescore en de navigatie.
